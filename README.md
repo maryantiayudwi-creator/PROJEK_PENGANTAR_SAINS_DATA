@@ -3,11 +3,16 @@
 *Klasifikasi Kelayakan Air Minum (Water Potability)*
 1. Deskripsi Singkat Proyek
    Proyek ini bertujuan membangun model klasifikasi untuk memprediksi kelayakan air minum berdasarkan karakteristik fisik dan
-   kimia air. Dataset yang digunakan adalah Water Potability, yang bersumber dari Kaggle. Variabel target pada proyek ini adalah
+   kimia air. Dataset yang digunakan adalah Water Potability, yang bersumber dari Kaggle. Variabel target pada proyek ini
+   adalah
    Potability, dengan dua kelas:
    - 0: air tidak layak minum
    - 1: air layak minum
-   Variabel prediktor yang digunakan terdiri dari sembilan karakteristik kualitas air, yaitu ph, Hardness, Solids, Chloramines, Sulfate, Conductivity, Organic_carbon, Trihalomethanes, dan Turbidity. Tahapan proyek meliputi perumusan tujuan dan pengumpulan data, pemahaman data, validasi data, pembersihan data, pemilihan fitur, transformasi data, penentuan label, pemodelan, serta evaluasi. Dua algoritma yang dibandingkan adalah Random Forest Classifier dan Support Vector Machine (SVM) dengan kernel RBF. Evaluasi dilakukan menggunakan accuracy, precision, recall, F1-score, dan confusion matrix.
+   Variabel prediktor yang digunakan terdiri dari sembilan karakteristik kualitas air, yaitu ph, Hardness, Solids,
+Chloramines, Sulfate, Conductivity, Organic_carbon, Trihalomethanes, dan Turbidity. Tahapan proyek meliputi perumusan tujuan
+dan pengumpulan data, pemahaman data, validasi data, pembersihan data, pemilihan fitur, transformasi data, penentuan label,
+pemodelan, serta evaluasi. Dua algoritma yang dibandingkan adalah Random Forest Classifier dan Support Vector Machine (SVM)
+dengan kernel RBF. Evaluasi dilakukan menggunakan accuracy, precision, recall, F1-score, dan confusion matrix.
 
 3. Anggota Kelompok
    - Ghaitsa Kamlillia Al-Muthi'ah    (K1D025046)
