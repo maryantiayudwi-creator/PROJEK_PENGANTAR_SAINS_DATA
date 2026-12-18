@@ -24,8 +24,8 @@ Proyek ini menerapkan tahapan dasar *data science workflow* untuk menyelesaikan 
 | No | Nama | NIM | Bagian Pekerjaan | Akun GitHub |
 |----|------|-----|------------------|-------------|
 | 1 | Ghaitsa Kamillia Al Muthi'ah | K1D025046 | Membantu mencari dataset, membuat susunan kerangka laporan, dan membuat ppt | ghaitsssaaa |
-| 2 | Muhammad Rieva Ahyana | K1D025047 | Mencari kodingan untuk pemodelan algoritma, membuat ppt | [rievarv] |
-| 3 | Novia Rizki Awaliyah | K1D025049 | Mencari ppt dan membuat ppt| [Ovinorzk] |
+| 2 | Muhammad Rieva Ahyana | K1D025047 | Mencari kodingan untuk pemodelan algoritma, membuat ppt | rievarv |
+| 3 | Novia Rizki Awaliyah | K1D025049 | Mencari ppt dan membuat ppt| Ovinorzk |
 | 4 | Ayu Dwi Maryanti | K1D025085 | Membuat link github, mengisi laporan, membuat ppt, dan kodingan untuk dataset yang digunakan| maryantiayudwi-creator |
 
 Bukti kontribusi masing-masing anggota dapat ditelusuri melalui riwayat commit repositori ini dan dirinci pada Lampiran 3 laporan.
